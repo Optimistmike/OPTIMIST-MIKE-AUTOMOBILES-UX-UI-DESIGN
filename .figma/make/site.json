@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Browse and shop cars, buses, trucks, and automotive products from a trusted vehicle dealership serving Ikorodu, Lagos.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
