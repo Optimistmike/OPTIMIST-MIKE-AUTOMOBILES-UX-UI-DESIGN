@@ -1,5 +1,14 @@
 import { useMemo, useState } from "react";
 import heroImage from "./assets/optimist-hero.png";
+import hondaAccordImage from "./assets/vehicles/honda-accord.jpg";
+import lexusRxImage from "./assets/vehicles/lexus-rx350.jpg";
+import mercedesActrosImage from "./assets/vehicles/mercedes-actros.jpg";
+import toyotaCamryImage from "./assets/vehicles/toyota-camry.jpg";
+import toyotaCoasterImage from "./assets/vehicles/toyota-coaster.jpg";
+import toyotaHiaceImage from "./assets/vehicles/toyota-hiace.jpg";
+import toyotaHighlanderImage from "./assets/vehicles/toyota-highlander.jpg";
+import toyotaHiluxImage from "./assets/vehicles/toyota-hilux.jpg";
+import toyotaPradoImage from "./assets/vehicles/toyota-prado.jpg";
 
 type Vehicle = {
   name: string;
@@ -12,22 +21,68 @@ type Vehicle = {
 
 const vehicles: Vehicle[] = [
   {
+    name: "Toyota Camry XSE",
+    type: "Cars",
+    price: "₦39,500,000",
+    detail: "2020 · Automatic · Petrol",
+    tag: "Foreign used",
+    image: toyotaCamryImage,
+  },
+  {
     name: "Lexus RX 350",
     type: "Cars",
     price: "₦48,500,000",
-    detail: "2021 · Automatic · Petrol",
-    tag: "Foreign used",
-    image:
-      "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1000&q=85",
+    detail: "2019 · Automatic · Petrol",
+    tag: "Luxury SUV",
+    image: lexusRxImage,
   },
   {
-    name: "Toyota Hiace",
+    name: "Honda Accord",
+    type: "Cars",
+    price: "₦32,800,000",
+    detail: "2020 · Automatic · Petrol",
+    tag: "Foreign used",
+    image: hondaAccordImage,
+  },
+  {
+    name: "Toyota Prado VX",
+    type: "Cars",
+    price: "₦92,000,000",
+    detail: "2022 · Automatic · 4WD",
+    tag: "Convoy ready",
+    image: toyotaPradoImage,
+  },
+  {
+    name: "Toyota Highlander XSE",
+    type: "Cars",
+    price: "₦68,500,000",
+    detail: "2021 · Automatic · AWD",
+    tag: "Family SUV",
+    image: toyotaHighlanderImage,
+  },
+  {
+    name: "Toyota Hilux",
+    type: "Trucks",
+    price: "₦57,000,000",
+    detail: "2022 · Automatic · 4×4",
+    tag: "Work & lifestyle",
+    image: toyotaHiluxImage,
+  },
+  {
+    name: "Toyota Hiace Commuter",
     type: "Buses",
     price: "₦62,000,000",
     detail: "2020 · 15 seats · Diesel",
     tag: "Ready for business",
-    image:
-      "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1000&q=85",
+    image: toyotaHiaceImage,
+  },
+  {
+    name: "Toyota Coaster",
+    type: "Buses",
+    price: "₦118,000,000",
+    detail: "2019 · 30 seats · Diesel",
+    tag: "Executive transport",
+    image: toyotaCoasterImage,
   },
   {
     name: "Mercedes Actros",
@@ -35,8 +90,7 @@ const vehicles: Vehicle[] = [
     price: "₦79,500,000",
     detail: "2018 · 6×4 · Diesel",
     tag: "Heavy duty",
-    image:
-      "https://images.unsplash.com/photo-1586191582056-b7f2f7a8bd84?auto=format&fit=crop&w=1000&q=85",
+    image: mercedesActrosImage,
   },
 ];
 
@@ -154,7 +208,7 @@ function App() {
           <div className="mx-auto grid max-w-[1400px] grid-cols-2 divide-x divide-white/15 px-5 sm:px-8 lg:grid-cols-4 lg:px-12">
             {[
               ["10+", "Years of trust"],
-              ["500+", "Vehicles delivered"],
+              ["900+", "Vehicles delivered"],
               ["Nationwide", "Delivery available"],
               ["Ikorodu", "Lagos, Nigeria"],
             ].map(([value, label]) => (
@@ -330,7 +384,17 @@ function App() {
             <a className="hover:text-black" href="#services">Services</a>
             <a className="hover:text-black" href="tel:+2348030000000">+234 803 000 0000</a>
           </div>
-          <p>© 2025 Optimist Mike. All rights reserved.</p>
+          <div className="text-left md:text-right">
+            <p>© 2025 Optimist Mike. All rights reserved.</p>
+            <a
+              className="mt-2 block text-[10px] hover:text-black"
+              href="https://commons.wikimedia.org"
+              rel="noreferrer"
+              target="_blank"
+            >
+              Vehicle photography: Wikimedia Commons
+            </a>
+          </div>
         </div>
       </footer>
     </main>
